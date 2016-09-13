@@ -1,7 +1,7 @@
 Laravel.vim depends on [composer.vim][vim-composer] and has an optional
 dependency on [dispatch.vim][dispatch] for asynchronous execution of commands
 and an optional dependency on [projectionist.vim][projectionist] for [navigation
-commands](navigation).
+commands](Navigation-Commands).
 
 ```vim
 Plug 'tpope/vim-dispatch'         " optional
