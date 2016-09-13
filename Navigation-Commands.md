@@ -1,0 +1,39 @@
+Laravel.vim provides navigation commands for editing files based on type. For
+example, you can use `:Econtroller FooController` to edit
+`app/Http/Controllers/FooController.php` and `:Econfig app` to edit
+`config/app.php`. Each navigation command offers completion for the given
+resource type.
+
+The `E` stands for `edit`. You also get `S`, `V`, and `T` variants that `split`,
+`vsplit`, and `tabedit`. These commands rely on
+[projectionist.vim][projectionist] (see [Requirements](Requirements)):
+
+[projectionist]: https://github.com/tpope/vim-projectionist
+
+| Command               | Applies to...                  |
+|-----------------------|--------------------------------|
+| `:Easset`             | Anything under `assets/`       |
+| `:Ebootstrap`         | Bootstrap files in `boostrap/` |
+| `:Ecommand`†          | Console commands               |
+| `:Econfig`            | Configuration files            |
+| `:Econtroller`        | HTTP controllers               |
+| `:Edoc`               | The `README.md` file           |
+| `:Eenv`               | Your `.env` and `.env.example` |
+| `:Eevent`             | Events                         |
+| `:Eexception`         | Exceptions                     |
+| `:Efactory`           | Model factories                |
+| `:Ejob`†              | Jobs                           |
+| `:Elanguage`          | Messages/translations          |
+| `:Elib`               | All class files under `app/`   |
+| `:Elistener`          | Event listeners                |
+| `:Emiddleware`        | HTTP middleware                |
+| `:Emigration`         | Database migrations            |
+| `:Epolicy`            | Auth policies                  |
+| `:Eprovider`          | Service providers              |
+| `:Erequest`           | HTTP form requests             |
+| `:Eroutes`            | HTTP routes files              |
+| `:Eseeder`            | Database seeders               |
+| `:Etest`              | All class files under `test/`  |
+| `:Eview`              | Blade templates                |
+
+† Or `:Econsole` and `:Ecommand`, respectively, for Laravel 5.0.
