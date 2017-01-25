@@ -26,6 +26,7 @@ The `E` stands for `edit`. You also get `S`, `V`, and `T` variants that `split`,
 | `:Elanguage`          | Messages/translations          |
 | `:Elib`               | All class files under `app/`   |
 | `:Elistener`          | Event listeners                |
+| `:Email`              | Mailables                      |
 | `:Emiddleware`        | HTTP middleware                |
 | `:Emigration`         | Database migrations            |
 | `:Epolicy`            | Auth policies                  |
