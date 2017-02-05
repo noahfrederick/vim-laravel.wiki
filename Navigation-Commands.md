@@ -34,7 +34,7 @@ The `E` stands for `edit`. You also get `S`, `V`, and `T` variants that `split`,
 | `:Erequest`           | HTTP form requests             |
 | `:Eroutes`            | HTTP routes files              |
 | `:Eseeder`            | Database seeders               |
-| `:Etest`              | All class files under `test/`  |
+| `:Etest`              | All class files under `tests/` |
 | `:Eview`              | Blade templates                |
 
 † Or `:Econsole` and `:Ecommand`, respectively, for Laravel 5.0.
