@@ -33,7 +33,9 @@ The `E` stands for `edit`. You also get `S`, `V`, and `T` variants that `split`,
 | `:Epolicy`            | Auth policies                  |
 | `:Eprovider`          | Service providers              |
 | `:Erequest`           | HTTP form requests             |
+| `:Eresource`          | HTTP resources                 |
 | `:Eroutes`            | HTTP routes files              |
+| `:Erule`              | Validation rules               |
 | `:Eseeder`            | Database seeders               |
 | `:Etest`              | All class files under `tests/` |
 | `:Eview`              | Blade templates                |
