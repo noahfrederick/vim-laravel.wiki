@@ -14,6 +14,7 @@ The `E` stands for `edit`. You also get `S`, `V`, and `T` variants that `split`,
 |-----------------------|--------------------------------|
 | `:Easset`             | Anything under `assets/`       |
 | `:Ebootstrap`         | Bootstrap files in `boostrap/` |
+| `:Echannel`           | Broadcast channels             |
 | `:Ecommand`†          | Console commands               |
 | `:Econfig`            | Configuration files            |
 | `:Econtroller`        | HTTP controllers               |
