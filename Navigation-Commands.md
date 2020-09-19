@@ -30,6 +30,7 @@ The `E` stands for `edit`. You also get `S`, `V`, and `T` variants that `split`,
 | `:Email`              | Mailables                      |
 | `:Emiddleware`        | HTTP middleware                |
 | `:Emigration`         | Database migrations            |
+| `:Emodel`             | Models                         |
 | `:Enotification`      | Notifications                  |
 | `:Epolicy`            | Auth policies                  |
 | `:Eprovider`          | Service providers              |
