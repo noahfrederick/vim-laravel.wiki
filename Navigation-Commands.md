@@ -49,5 +49,4 @@ The `E` stands for `edit`. You also get `S`, `V`, and `T` variants that `split`,
 
 Some navigation commands provide intelligent defaults when you don't provide an
 argument. For example, `:Eroutes web` takes you to `routes/web.php`, while
-`:Eroutes` alone takes you to `app/Providers/RouteServiceProvider.php` where
-your route groups/files are registered.
+`:Eroutes` without argument takes you to `app/Providers/RouteServiceProvider.php`.
