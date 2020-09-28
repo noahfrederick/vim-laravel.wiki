@@ -48,5 +48,5 @@ The `E` stands for `edit`. You also get `S`, `V`, and `T` variants that `split`,
 † Or `:Econsole` and `:Ecommand`, respectively, for Laravel 5.0.
 
 Some navigation commands provide intelligent defaults when you don't provide an
-argument. For example, `:Eroutes web` takes you to `routes/web.php`, while
-`:Eroutes` without argument takes you to `app/Providers/RouteServiceProvider.php`.
+argument. For example, from a routes file, `:Eprovider` without argument takes
+you to `app/Providers/RouteServiceProvider.php`.
