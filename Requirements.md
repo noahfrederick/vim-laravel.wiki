@@ -1,12 +1,22 @@
-Laravel.vim has optional dependencies on [composer.vim][vim-composer],
-[dispatch.vim][dispatch] (the `:Console` command),
-[projectionist.vim][projectionist] ([navigation
-commands](Navigation-Commands)), and
-[nvim-completion-manager][ncm] or [NCM2][ncm2] (insert-mode completion):
+Laravel.vim has special integrations with several other plug-ins, and many optional features depend on them:
 
-	Plug 'tpope/vim-dispatch'             "| Optional
-	Plug 'tpope/vim-projectionist'        "|
-	Plug 'noahfrederick/vim-composer'     "|
+| Feature                                                           | Depends on...                                                       |
+|-------------------------------------------------------------------|---------------------------------------------------------------------|
+| Class namespace detection                                         | [composer.vim][vim-composer]                                        |
+| Feature detection (for compatibility with older Laravel versions) | [composer.vim][vim-composer]                                        |
+| Jump to class definition with `gf`                                | [composer.vim][vim-composer] and [projectionist.vim][projectionist] |
+| The `:Console` and `:Start` commands                              | [dispatch.vim][dispatch] and [projectionist.vim][projectionist]     |
+| [Navigation commands](Navigation-Commands)                        | [projectionist.vim][projectionist]                                  |
+| `Artisan make:*` loads generated file into buffer                 | [projectionist.vim][projectionist]                                  |
+| Insert-mode completion                                            | [nvim-completion-manager][ncm] or [NCM2][ncm2]†                     |
+
+† Want to see another completion manager supported? [Help add support](https://github.com/noahfrederick/vim-laravel/issues/12).
+
+## Installation with vim-plug
+
+	Plug 'tpope/vim-dispatch'
+	Plug 'tpope/vim-projectionist'
+	Plug 'noahfrederick/vim-composer'
 	Plug 'noahfrederick/vim-laravel'
 
 [vim-composer]: https://github.com/noahfrederick/vim-composer
