@@ -1,3 +1,5 @@
+## Built-in Navigation Commands
+
 Laravel.vim provides navigation commands for editing files based on type. For
 example, you can use `:Econtroller FooController` to edit
 `app/Http/Controllers/FooController.php` and `:Econfig app` to edit
@@ -50,3 +52,22 @@ The `E` stands for `edit`. You also get `S`, `V`, and `T` variants that `split`,
 Some navigation commands provide intelligent defaults when you don't provide an
 argument. For example, from a routes file, `:Eprovider` without argument takes
 you to `app/Providers/RouteServiceProvider.php`.
+
+## Adding Your Own
+
+You can create your own custom navigation commands for Laravel projects. For example, to edit log files with `:Elog`, add the following to your `.vimrc` or `init.vim`:
+
+```vim
+augroup init_laravel
+  autocmd!
+  autocmd User ProjectionistDetect
+        \ if exists('b:laravel_root') |
+        \   call projectionist#append(b:laravel_root, {
+        \     'storage/logs/*.log': { 'type': 'log' },
+        \     'storage/logs/laravel.log': { 'type': 'log' }
+        \   }) |
+        \ endif
+augroup END
+```
+
+See `:help projectionist` for further documentation on creating and using navigation commands.
